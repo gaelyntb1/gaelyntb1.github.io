@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gaelyn Brown — ART 10C Digital Media Portfolio</title>
+<meta name="description" content="Digital media portfolio for SMC ART 10C: collage, logo design, video, creative coding, and 3D.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <p class="kicker">SMC · ART 10C Digital Media · Fall 2026</p>
+  <h1>Gaelyn Brown</h1>
+  <!-- TODO (Gaelyn): replace this with 2–3 sentences in your own words. -->
+  <p class="intro">A semester of digital media experiments — where nature keeps finding its way into the city, and code becomes a sketchbook.</p>
+  <nav class="filters" aria-label="Filter projects by medium">
+    <button class="filter-btn is-active" data-filter="all">All work</button>
+    <button class="filter-btn" data-filter="image">Image</button>
+    <button class="filter-btn" data-filter="code">Code</button>
+    <button class="filter-btn" data-filter="motion">Motion &amp; 3D</button>
+  </nav>
+</header>
+
+<main class="grid" id="project-grid">
+  <article class="card" data-category="image">
+    <img class="thumb-img" src="media/digital-collage.jpg" alt="Digital Collage — a forest growing through a city street">
+    <h2>Digital Collage</h2>
+    <p class="medium">Adobe Photoshop · Layer masks, blending modes, adjustment layers</p>
+    <!-- TODO (Gaelyn): 1–2 sentences about your forest-through-the-city idea. -->
+    <p>A forest grows through a downtown street — fog, roots, and a deer reclaiming the asphalt.</p>
+  </article>
+
+  <article class="card" data-category="image">
+    <img class="thumb-img" src="media/vector-logo.png" alt="Vector Logo Design — tree-shaped letter G">
+    <h2>Vector Logo Design</h2>
+    <p class="medium">Adobe Illustrator · Pen &amp; shape tools</p>
+    <!-- TODO (Gaelyn): who is the logo for, and why this mark? -->
+    <p>An original logo designed to work in color and in black-and-white.</p>
+  </article>
+
+  <article class="card" data-category="motion">
+    <video class="thumb-img" controls preload="metadata" src="media/video-presentation.mp4"></video>
+    <h2>Video Presentation</h2>
+    <p class="medium">Adobe Premiere Pro · 1–2 minutes</p>
+    <!-- TODO (Gaelyn): one sentence on your topic. -->
+    <p>A short video on digital media, art, and technology, with title sequence and text overlays.</p>
+  </article>
+
+  <article class="card" data-category="code">
+    <img class="thumb-img" src="media/shapes-in-the-matrix.png" alt="Shapes in the Matrix — geometric Processing composition">
+    <h2>Shapes in the Matrix</h2>
+    <p class="medium">Processing · Geometric composition</p>
+    <!-- TODO (Gaelyn): what were you exploring with position, size, and color? -->
+    <p>A geometric composition exploring position, size, color, and layering.</p>
+  </article>
+
+  <article class="card" data-category="code">
+    <img class="thumb-img" src="media/variables-conditionals.png" alt="Variables and Conditional Statements — interactive day and night Processing sketch">
+    <h2>Variables &amp; Conditional Statements</h2>
+    <p class="medium">Processing · Interactive sketch</p>
+    <!-- TODO (Gaelyn): how does it respond to the mouse? -->
+    <p>An interactive sketch that responds to mouse movement and clicks using variables and if/else logic.</p>
+  </article>
+
+  <article class="card" data-category="motion">
+    <img class="thumb-img" src="media/blender-scene.jpg" alt="Introduction to Blender — low-poly tree, building, and sun scene">
+    <h2>Introduction to Blender</h2>
+    <p class="medium">Blender · Modeling, materials, lighting, camera</p>
+    <!-- TODO (Gaelyn): what did you build? -->
+    <p>A simple original 3D scene with multiple objects and materials.</p>
+  </article>
+</main>
+
+<footer>
+  <p>Built for ART 10C Digital Media, Santa Monica College, Fall 2026.</p>
+</footer>
+
+<div class="lightbox" id="lightbox" hidden>
+  <button class="lightbox-close" id="lightbox-close" aria-label="Close image viewer">&times;</button>
+  <img id="lightbox-img" alt="">
+  <p id="lightbox-caption"></p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
